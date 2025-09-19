@@ -1,0 +1,4 @@
+# build artifacts
+finn_platformer
+*.o
+.DS_Store
